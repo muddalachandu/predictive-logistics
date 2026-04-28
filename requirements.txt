@@ -1,0 +1,10 @@
+Flask==3.0.0
+pymongo==4.6.1
+google-generativeai
+requests
+flask-login
+werkzeug
+flask-socketio
+simple-websocket
+python-dotenv
+twilio
